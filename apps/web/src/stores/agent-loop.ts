@@ -98,7 +98,7 @@ async function buildGameContext(): Promise<string | null> {
 				parts.push(`\n=== Scene Graph (${sceneTree.objects.length} objects) ===`);
 				parts.push(`Canvas: ${sceneTree.settings.width}x${sceneTree.settings.height}`);
 				for (const obj of sceneTree.objects.slice(0, 30)) {
-					parts.push(`  - ${obj.name || obj.id} (${obj.type}) [${Math.round(obj.x)},${Math.round(obj.y)}]`);
+					parts.push(`  - ${obj.id} [${Math.round(obj.x)},${Math.round(obj.y)}] (${Math.round(obj.width)}x${Math.round(obj.height)})`);
 				}
 				if (sceneTree.objects.length > 30) {
 					parts.push(`  ... +${sceneTree.objects.length - 30} more`);

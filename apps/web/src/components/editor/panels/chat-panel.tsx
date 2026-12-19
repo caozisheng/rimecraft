@@ -249,6 +249,7 @@ export function ChatPanel() {
 	};
 
 	const currentRole = activeRoleId ?? expertRole;
+	const currentRoleInfo = currentRole in m.roles ? m.roles[currentRole as GameExpertRole] : undefined;
 
 	return (
 		<div className="flex h-full flex-col bg-background">
@@ -271,10 +272,10 @@ export function ChatPanel() {
 					<>
 						<Sparkles className="h-4 w-4 text-game-primary" />
 						<span className="text-sm font-medium">
-							{m.roles[currentRole]?.name ?? m.chat.aiAssistant}
+							{currentRoleInfo?.name ?? m.chat.aiAssistant}
 						</span>
 						<span className="hidden text-xs text-muted-foreground sm:inline">
-							{m.roles[currentRole]?.description}
+							{currentRoleInfo?.description}
 						</span>
 						<div className="relative ml-auto flex items-center gap-1">
 							<button

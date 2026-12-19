@@ -39,7 +39,7 @@
         "react-markdown": "^10.1.0",
         "react-resizable-panels": "^2.1.7",
         "react-router": "^7.5.0",
-        "rimeagent": "github:caozisheng/rimeagent",
+        "rimeagent": "github:openrime/rimeagent#d02c6744db72586b696a28ed93b7c6acda4edb34",
         "sonner": "^1.7.1",
         "tailwind-merge": "^3.5.0",
         "tailwindcss-animate": "^1.0.7",
@@ -89,7 +89,7 @@
         "react-dom": "^19.0.0",
         "react-markdown": "^10.1.0",
         "react-resizable-panels": "^2.1.7",
-        "rimeagent": "github:caozisheng/rimeagent",
+        "rimeagent": "github:openrime/rimeagent#d02c6744db72586b696a28ed93b7c6acda4edb34",
         "sonner": "^1.7.1",
         "tailwind-merge": "^3.5.0",
         "tailwindcss-animate": "^1.0.7",
@@ -826,7 +826,7 @@
 
     "remark-rehype": ["remark-rehype@11.1.2", "https://registry.npmmirror.com/remark-rehype/-/remark-rehype-11.1.2.tgz", { "dependencies": { "@types/hast": "^3.0.0", "@types/mdast": "^4.0.0", "mdast-util-to-hast": "^13.0.0", "unified": "^11.0.0", "vfile": "^6.0.0" } }, "sha512-Dh7l57ianaEoIpzbp0PC9UKAdCSVklD8E5Rpw7ETfbTl3FqcOOgq5q2LVDhgGCkaBv7p24JXikPdvhhmHvKMsw=="],
 
-    "rimeagent": ["rimeagent@github:caozisheng/rimeagent#f30d9cb", { "dependencies": { "nanoid": "^5.1.5" } }, "caozisheng-rimeagent-f30d9cb", "sha512-ql65NxaM5zQYFOymuBZwDESIPrXj/wgX4gqeYZezvXFceN1slUa0Gg5ulGNXqUS/Xt/yU3m6zqbzCvTW+ER6WA=="],
+    "rimeagent": ["rimeagent@github:openrime/rimeagent#d02c674", { "dependencies": { "nanoid": "^5.1.5" }, "peerDependencies": { "ai": ">=5" }, "optionalPeers": ["ai"] }, "openrime-RimeAgent-d02c674", "sha512-qythOw0beCDv7M9W2zmLn46vLisep5zuK1Qc56U7T8OMmELcLKDpJuxjiyP6JANOhRFM7RPrZJ5gfACURD5j2w=="],
 
     "rollup": ["rollup@4.60.3", "https://registry.npmmirror.com/rollup/-/rollup-4.60.3.tgz", { "dependencies": { "@types/estree": "1.0.8" }, "optionalDependencies": { "@rollup/rollup-android-arm-eabi": "4.60.3", "@rollup/rollup-android-arm64": "4.60.3", "@rollup/rollup-darwin-arm64": "4.60.3", "@rollup/rollup-darwin-x64": "4.60.3", "@rollup/rollup-freebsd-arm64": "4.60.3", "@rollup/rollup-freebsd-x64": "4.60.3", "@rollup/rollup-linux-arm-gnueabihf": "4.60.3", "@rollup/rollup-linux-arm-musleabihf": "4.60.3", "@rollup/rollup-linux-arm64-gnu": "4.60.3", "@rollup/rollup-linux-arm64-musl": "4.60.3", "@rollup/rollup-linux-loong64-gnu": "4.60.3", "@rollup/rollup-linux-loong64-musl": "4.60.3", "@rollup/rollup-linux-ppc64-gnu": "4.60.3", "@rollup/rollup-linux-ppc64-musl": "4.60.3", "@rollup/rollup-linux-riscv64-gnu": "4.60.3", "@rollup/rollup-linux-riscv64-musl": "4.60.3", "@rollup/rollup-linux-s390x-gnu": "4.60.3", "@rollup/rollup-linux-x64-gnu": "4.60.3", "@rollup/rollup-linux-x64-musl": "4.60.3", "@rollup/rollup-openbsd-x64": "4.60.3", "@rollup/rollup-openharmony-arm64": "4.60.3", "@rollup/rollup-win32-arm64-msvc": "4.60.3", "@rollup/rollup-win32-ia32-msvc": "4.60.3", "@rollup/rollup-win32-x64-gnu": "4.60.3", "@rollup/rollup-win32-x64-msvc": "4.60.3", "fsevents": "~2.3.2" }, "bin": { "rollup": "dist/bin/rollup" } }, "sha512-pAQK9HalE84QSm4Po3EmWIZPd3FnjkShVkiMlz1iligWYkWQ7wHYd1PF/T7QZ5TVSD6uSTon5gBVMSM4JfBV+A=="],
 

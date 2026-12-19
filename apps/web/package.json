@@ -17,7 +17,7 @@
 		"@radix-ui/react-separator": "^1.1.8",
 		"@radix-ui/react-slot": "^1.2.4",
 		"@radix-ui/react-tooltip": "^1.2.8",
-		"rimeagent": "github:caozisheng/rimeagent",
+		"rimeagent": "github:openrime/rimeagent#d02c6744db72586b696a28ed93b7c6acda4edb34",
 		"@rimecraft/code-editor": "workspace:*",
 		"@rimecraft/core": "workspace:*",
 		"@rimecraft/phaser-runtime": "workspace:*",

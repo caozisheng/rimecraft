@@ -2,7 +2,7 @@ import { NextRequest, NextResponse } from "next/server";
 
 export async function POST(request: NextRequest) {
 	const body = await request.json();
-	const { provider, baseUrl, apiKey, ...payload } = body;
+	const { provider, baseUrl, apiKey, maxTokens, ...rest } = body;
 
 	if (!baseUrl || !apiKey) {
 		return NextResponse.json(
@@ -12,6 +12,17 @@ export async function POST(request: NextRequest) {
 	}
 
 	const isAnthropic = provider === "anthropic";
+	const payload: Record<string, unknown> = { ...rest };
+	if (maxTokens !== undefined && payload.max_tokens === undefined) {
+		payload.max_tokens = maxTokens;
+	}
+	if (payload.stream === undefined) {
+		payload.stream = true;
+	}
+	if (!isAnthropic && Array.isArray(payload.tools) && payload.tools.length > 0 && payload.tool_choice === undefined) {
+		payload.tool_choice = "auto";
+	}
+
 	const target = isAnthropic
 		? `${baseUrl.replace(/\/+$/, "")}/v1/messages`
 		: `${baseUrl.replace(/\/+$/, "")}/chat/completions`;
